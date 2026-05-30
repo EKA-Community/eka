@@ -10,7 +10,7 @@
 
 ## 1. Formal EKA Definition
 
-$$\large\boxed{EKA = ( K, \; R, \; \Theta, \; \Phi, \; \Gamma)}$$
+$$\large\boxed{EKA = ( K, \ \ R, \ \ \Theta, \ \ \Phi, \ \ \Gamma)}$$
 
 | Component | Name | Description |
 | --- | --- | --- |
