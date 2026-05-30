@@ -1,0 +1,131 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[paperheight=297mm,paperwidth=210mm, margin=12mm, includehead, includefoot, showcrop]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{multicol}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\pagestyle{empty}
+
+% Crop marks (visual)
+\newcommand{\cropmarks}{
+\begin{tikzpicture}[remember picture, overlay, line width=0.2pt]
+    \draw ([xshift=-3mm]current page.north west) -- ([xshift=3mm]current page.north west);
+    \draw ([yshift=-3mm]current page.north west) -- ([yshift=3mm]current page.north west);
+    \draw ([xshift=3mm]current page.north east) -- ([xshift=-3mm]current page.north east);
+    \draw ([yshift=-3mm]current page.north east) -- ([yshift=3mm]current page.north east);
+    \draw ([xshift=-3mm]current page.south west) -- ([xshift=3mm]current page.south west);
+    \draw ([yshift=-3mm]current page.south west) -- ([yshift=3mm]current page.south west);
+    \draw ([xshift=3mm]current page.south east) -- ([xshift=-3mm]current page.south east);
+    \draw ([yshift=-3mm]current page.south east) -- ([yshift=3mm]current page.south east);
+\end{tikzpicture}
+}
+
+\begin{document}
+\cropmarks
+
+% Title (span both columns)
+\twocolumn[
+    \begin{center}
+        {\Huge \textbf{EKA Quick Reference}} \\[2mm]
+        {\large Executable Knowledge Architecture – Definition, Roadmap \& Maturity Levels} \\[2mm]
+        {\small © Xiaoqi (Yasen) Zhao – Free to distribute with attribution}
+        \vspace{4mm}
+        \hrule
+        \vspace{6mm}
+    \end{center}
+]
+
+% ===== LEFT COLUMN =====
+\section*{1. Formal Definition}
+\[
+\boxed{EKA = (K,\;R,\;\Theta,\;\Phi,\;\Gamma)}
+\]
+\begin{tabular}{p{0.2\linewidth}p{0.7\linewidth}}
+    \textbf{K} & Knowledge Graph – nodes + edges conforming to ontology \\
+    \textbf{R} & Reasoning \& Rules – OWL, SWRL inference \\
+    \textbf{\(\Theta\)} & Triggers – semantic events, SPARQL, time \\
+    \textbf{\(\Phi\)} & Execution Actions – APIs, workflows, alerts \\
+    \textbf{\(\Gamma\)} & Governance – SHACL, access control, audit \\
+\end{tabular}
+
+\section*{2. Six-Layer Roadmap}
+\begin{tabular}{p{0.25\linewidth}p{0.45\linewidth}p{0.2\linewidth}}
+    \toprule
+    Layer & Artefact & EKA Comp. \\
+    \midrule
+    1. Diagramming & Conceptual sketches & — \\
+    2. Meta-Model & Structural rules & req. K, \(\Gamma\) \\
+    3. Ontology & OWL classes, properties & R + \(\Gamma\) \\
+    4. RDF Serialization & RDF/XML, Turtle & portability \\
+    5. Knowledge Graph & Populated graph & K \\
+    6. Executable Intelligence & Event-driven actions & \(\Theta\) + \(\Phi\) \\
+    \bottomrule
+\end{tabular}
+
+\section*{3. Maturity Levels (L0–L3)}
+\begin{tabular}{p{0.12\linewidth}p{0.25\linewidth}cccccp{0.2\linewidth}}
+    \toprule
+    Level & Name & K & R & \(\Theta\) & \(\Phi\) & \(\Gamma\) & Use case \\
+    \midrule
+    L0 & Semantic Modeling & ✗ & ✓ & ✗ & ✗ & part & Learning \\
+    L1 & Knowledge Graph & ✓ & ✓ & ✗ & ✗ & part & Repository \\
+    L2 & Reactive Knowledge & ✓ & ✓ & ✓ & ✗* & ✓ & Monitoring \\
+    L3 & Executable Intelligence & ✓ & ✓ & ✓ & ✓ & ✓ & Autonomous AI \\
+    \bottomrule
+\end{tabular}
+{\small *L2 human-in-loop; L3 fully automated \(\Phi\)}
+
+% ===== RIGHT COLUMN (automatic) =====
+\section*{4. Quick Rules}
+\begin{tabular}{p{0.5\linewidth}p{0.4\linewidth}}
+    \toprule
+    If you have… & Level \\
+    \midrule
+    Only OWL file (Protégé) & L0 \\
+    Ontology + graph DB (manual) & L1 \\
+    L1 + triggers (alerts/emails) & L2 \\
+    L2 + fully automated actions & \textbf{L3 – Full EKA} \\
+    \bottomrule
+\end{tabular}
+
+\section*{5. EKA vs. Related Concepts}
+\begin{tabular}{p{0.45\linewidth}p{0.45\linewidth}}
+    \toprule
+    Concept & Relation to EKA \\
+    \midrule
+    OWL Reasoner (HermiT, Pellet) & Component of R \\
+    Knowledge Graph (Neo4j, GraphDB) & Layer K (necessary) \\
+    Rule Engine (Drools, DMN) & Can implement parts of R, \(\Phi\) \\
+    Semantic Web Stack & Extended with \(\Theta\), \(\Phi\) \\
+    TOGAF / ArchiMate & Semantic automation pillar \\
+    \bottomrule
+\end{tabular}
+
+\section*{6. EKA Readiness Checklist}
+\begin{itemize}
+    \item[□] \textbf{K} – Populated knowledge graph?
+    \item[□] \textbf{R} – Automatic inference?
+    \item[□] \textbf{\(\Theta\)} – Triggers defined?
+    \item[□] \textbf{\(\Phi\)} – Automated actions configured?
+    \item[□] \textbf{\(\Gamma\)} – SHACL + access control + audit?
+\end{itemize}
+\textbf{Score:} 0–2 = Semantic project | 3–4 = Reactive (L2) | 5 = \textbf{Full EKA (L3)}
+
+\section*{7. Core Principle}
+\begin{center}
+    \fbox{\parbox{0.9\linewidth}{\centering \itshape Knowledge is not only represented – it is executed.}}
+\end{center}
+EKA answers not just \textit{“What is true?”} but also \textit{“What should be done automatically, based on what is true?”}
+
+% Footer
+\vfill
+\begin{center}
+    \rule{0.7\linewidth}{0.2pt} \\
+    {\small Appendix A – EKA Quick Reference v1.0 (2026-05-30) | Xiaoqi.com/EKA}
+\end{center}
+
+\end{document}

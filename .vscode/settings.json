@@ -1,0 +1,13 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/d:\\Repo\\eka\\docs\\eka-quick-ref_en.aux": true,
+        "**/d:\\Repo\\eka\\docs\\eka-quick-ref_en.log": true,
+        "**/d:\\Repo\\eka\\docs\\eka-quick-ref_en.gz": true,
+        "**/d:\\Repo\\eka\\docs\\eka-quick-ref_en.out": true
+    }
+}
