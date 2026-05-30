@@ -6,6 +6,7 @@
   - [1. Formal EKA Definition](#1-formal-eka-definition)
   - [2. EKA Implementation Roadmap (Six Layers)](#2-eka-implementation-roadmap-six-layers)
   - [3. EKA Maturity Levles (L0 - L3)](#3-eka-maturity-levles-l0---l3)
+  - [4. Quick Rules of Thumb](#4-quick-rules-of-thumb)
 
 ## 1. Formal EKA Definition
 
@@ -35,4 +36,15 @@ $$\boxed{EKA = ( K, \; R, \; \Theta, \; \Phi, \; \Gamma)}$$
 | Level | Name | Characteristics | $K$ | $R$ | $\Theta$ | $\Phi$ | $\Gamma$ | Typical Use Case |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L0 | Semantic Modeling | OWL ontology only, no graph, no execution | $\color{red}\mathbf{\times}$ | $\color{green}\checkmark$ | $\color{red}\mathbf{\times}$ | $\color{red}\mathbf{\times}$ | Partial | Learning, academic, exploration |
-| L1 | Knowledge Graph | Ontology + populated, queryable graph | $\
+| L1 | Knowledge Graph | Ontology + populated, queryable graph | $\color{green}\checkmark$ | $\color{green}\checkmark$ | $\color{red}\mathbf{\times}$ | $\color{red}\mathbf{\times}$ | Partial | Enterprise knowledge repository |
+| L2 | Reactive Knowledge | L1 + triggers and notifications | $\color{green}\checkmark$ | $\color{green}\checkmark$ | $\color{green}\checkmark$ | Partial | $\color{green}\checkmark$ | Compliance monitoring, alerting |
+| L3 | Executable Intelligence (full EKA) | L2 + autonomous actions + full governance | $\color{green}\checkmark$ | $\color{green}\checkmark$ | $\color{green}\checkmark$ | $\color{green}\checkmark$ | $\color{green}\checkmark$ | Autonomous AI, digital twins, closed-loop systems |
+
+Note: L2 uses $\Phi$ to trigger notification or human-in-the-loop actions, L3 fully automates $\Phi$.
+
+## 4. Quick Rules of Thumb
+
+| If you have... | Then you are at... | But you are NOT yet EKA unless... |
+| --- | --- | --- |
+| Only an OWL file (Protégé) | L0 | --- |
+|
