@@ -2,11 +2,16 @@
 
 **Executable Knowledge Architecture - Formal Definition, Roadmap, and Maturity Levels**
 
+> *One-page reference for practitioners, architects, and knowledge engineers.*
+
 - [EKA Quick Reference](#eka-quick-reference)
   - [1. Formal EKA Definition](#1-formal-eka-definition)
   - [2. EKA Implementation Roadmap (Six Layers)](#2-eka-implementation-roadmap-six-layers)
   - [3. EKA Maturity Levles (L0 - L3)](#3-eka-maturity-levles-l0---l3)
   - [4. Quick Rules of Thumb](#4-quick-rules-of-thumb)
+  - [5. EKA vs. Related Concepts](#5-eka-vs-related-concepts)
+  - [6. EKA Readiness Checklist](#6-eka-readiness-checklist)
+  - [7. Core Principle (Memorize This)](#7-core-principle-memorize-this)
 
 ## 1. Formal EKA Definition
 
@@ -14,7 +19,7 @@ $$\large\boxed{EKA = ( K, \ \ R, \ \ \Theta, \ \ \Phi, \ \ \Gamma)}$$
 
 | Component | Name | Description |
 | --- | --- | --- |
-| $K$ | Knowledge Graph | Nodes (entities/individuals) + edges (semantic relationships) conforming to an ontology |
+| $K$ | Knowledge Graph | Nodes (entities/individuals) + edges (semantic relationships), conforming to an ontology |
 | $R$ | Reasoning & Rules | OWL inference rules, SWRL, or custom logic that derives new facts |
 | $\Theta$ | Triggers | Semantic events, SPARQL queries, time schedules, or state changes that intiate execution |
 | $\Phi$ | Execution Actions | API calls, workflow invocations, alerts, database updates, or external system commands |
@@ -47,4 +52,44 @@ Note: L2 uses $\Phi$ to trigger notification or human-in-the-loop actions, L3 fu
 | If you have... | Then you are at... | But you are NOT yet EKA unless... |
 | --- | --- | --- |
 | Only an OWL file (Protégé) | L0 | --- |
-|
+| Ontology + graph database (queried manually) | L1 | You have triggers ($\Theta$) and actions ($\Phi$) |
+| Triggers that send alerts/emails | L2 | Actions are fully automated, not requiring human intervention |
+| Automated actions invoked by semantic conditions | **L3-Full EKA** | --- |
+
+## 5. EKA vs. Related Concepts
+
+| Concepts | Relationship to EKA |
+| --- | --- |
+| **OWL Reasoner** (Pellet, HermiT) | A component or $R$, not the whole EKA |
+| **Knowledge Graph** (Neo4j, GraphDB) | The $K$ layer - necesary but not sufficient |
+| **Rule Engine** (Drools, DMN) | Can implement parts of $R$ and $\Phi$ |
+| **Semantic Web Stack** | EKA extends it with an explicit execution layer ($\Theta$, $\Phi$) |
+| **TOGAF / ArchiMate** | EKA can serve as the semantic automation pillar |
+
+## 6. EKA Readiness Checklist
+
+Use this checklist to assess any semantic project against the EKA framework.
+
+- $K$ - **Knowledge Graph**: Populated graph with individuals and relationships?
+- $R$ - **Reasoning**: Inferred relationships automatically derived?
+- $\Theta$ - **Triggers**: Conditions (queries, events, time) defined?
+- $\Phi$ - **Actions**: Automatic API calls, workflows, or alerts configured?
+- $\Gamma$ - **Governance**: SHACL validation, access control, and audit enabled?
+
+Scoring:
+
+- 0-2 checks: **Semantic Project** (not yet EKA)
+- 3-4 checks: **Reactive Knowledge System** (L2)
+- 5 checks: **Full EKA Implementation** (L3)
+
+## 7. Core Principle (Memorize This)
+
+> **Knowledge is not only represented - it is executed!**
+
+An EKA system does not just answer _"What is true?"_ (ontology + graph).
+
+It also answers _"What should be done automatically, based on what is true?"_ (triggers + actions + governance).
+
+---
+
+Last Updated at 2026-05-30
