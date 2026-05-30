@@ -5,6 +5,7 @@
 - [EKA Quick Reference](#eka-quick-reference)
   - [1. Formal EKA Definition](#1-formal-eka-definition)
   - [2. EKA Implementation Roadmap (Six Layers)](#2-eka-implementation-roadmap-six-layers)
+  - [3. EKA Maturity Levles (L0 - L3)](#3-eka-maturity-levles-l0---l3)
 
 ## 1. Formal EKA Definition
 
@@ -29,3 +30,9 @@ $$\boxed{EKA = ( K, \; R, \; \Theta, \; \Phi, \; \Gamma)}$$
 | 5. Knowledge Graph | Pupulated graph with individuals and inferences | Neo4j, GraphDB, Stardog | $K$ |
 | 6. Executable Intelligence | Event-driven actions and decisions | EKA runtime, customer orchestrator | $\Theta$ + $\Phi$ |
 
+## 3. EKA Maturity Levles (L0 - L3)
+
+| Level | Name | Characteristics | $K$ | $R$ | $\Theta$ | $\Phi$ | $\Gamma$ | Typical Use Case |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L0 | Semantic Modeling | OWL ontology only, no graph, no execution | $\color{red}\mathbf{\times}$ | $\color{green}\checkmark$ | $\color{red}\mathbf{\times}$ | $\color{red}\mathbf{\times}$ | Partial | Learning, academic, exploration |
+| L1 | Knowledge Graph | Ontology + populated, queryable graph | $\
