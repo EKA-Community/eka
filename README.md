@@ -47,6 +47,36 @@ EKA is designed to bridge the gap between **human understanding and machine exec
 
 Here is the [EAK Implementation Roadmap View](./docs/eka-roadmap.md)
 
+## 📚 EKA Publications
+
+EKA is not only a framework — it is also a growing body of practical learning materials, books, and hands-on implementations designed to help practitioners move from concepts to executable intelligence.
+
+### 🍕 First Publication — *Protégé Pizza Ontology Practice*
+
+Our first open publication is:
+
+**Protégé Pizza Ontology Practice**  
+A hands-on guide for learning ontology engineering using the famous `pizza.owl` example with Protégé.
+
+📖 **Read Online (Open Source & Free):**  
+https://github.com/yasenstar/protege_pizza/tree/main/ebook
+
+This book is part of the EKA learning journey and sits in the middle of the EKA roadmap:
+
+**Enterprise Architecture → Meta Model → Ontology → Knowledge Graph → Executable Intelligence**
+
+The guide connects directly with the `pizza.owl` tutorial ecosystem and is supported by a growing video series for step-by-step practice and implementation. It is designed to help learners bridge theory and hands-on ontology modeling.
+
+🎥 **Related Pizza.owl Video Series:**  
+(Linked through the repository and tutorial series)
+
+📘 **Published Edition on LeanPub (Support the Project):**  
+https://leanpub.com/pizza-owl-ontology-practice
+
+If you find the work useful, your support through the LeanPub edition helps sustain future EKA-related publications and educational materials.
+
+🚀 **More books are coming** as the EKA ecosystem expands — covering ontology engineering, enterprise meta-modeling, knowledge graphs, executable architecture, and AI-driven intelligence systems.
+
 ## EKA in Action
 
 Here https://github.com/yasenstar/EA_MetaModel/releases you can find the latest release of EA Meta Model practices.
