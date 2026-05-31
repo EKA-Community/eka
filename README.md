@@ -68,7 +68,9 @@ This book is part of the EKA learning journey and sits in the middle of the EKA 
 The guide connects directly with the `pizza.owl` tutorial ecosystem and is supported by a growing video series for step-by-step practice and implementation. It is designed to help learners bridge theory and hands-on ontology modeling.
 
 🎥 **Related Pizza.owl Video Series:**  
-(Linked through the repository and tutorial series)
+- YouTube: https://www.youtube.com/playlist?list=PL6DEHvciXKeUx4P32B3hKMK1t6mC8RhsW
+- BiliBili (B站): https://space.bilibili.com/158390142/lists/2469670?type=season
+- Douyin (抖音): https://www.douyin.com/video/7298014998062714121
 
 📘 **Published Edition on LeanPub (Support the Project):**  
 https://leanpub.com/pizza-owl-ontology-practice
