@@ -4,7 +4,23 @@
 
 ![eka-onepage](img/EKA-onepage.png)
 
-## About EKA and its Name (关于EKA的缩写名字的释义)
+The name reflects a fundamental shift in how knowledge and enterprise architecture are understood and applied. Traditionally, architecture artifacts—such as diagrams, documents, and models—are often static, descriptive, and difficult to operationalize. EKA aims to transform these passive representations into **executable intelligence**.
+
+In EKA:
+
+- **Executable** means knowledge is not only documented but can also be interpreted, reasoned, validated, queried, and automated.
+- **Knowledge** represents structured organizational understanding, including business concepts, relationships, rules, semantics, and contextual meaning.
+- **Architecture** provides the foundational structure that connects strategy, business, data, applications, technology, and intelligence into an integrated and reusable system.
+
+By combining **enterprise architecture**, **meta-modeling**, **ontology**, **knowledge graphs**, and **AI-driven reasoning**, EKA enables organizations to evolve from **static architecture repositories** to **living**, **executable knowledge systems**.
+
+The vision of EKA is simple yet transformative:
+
+> **From Static Architecture to Executable Intelligence**
+
+EKA is designed to bridge the gap between **human understanding and machine execution**, allowing architecture to become not only a source of documentation, but also a driver of analysis, automation, decision intelligence, and continuous evolution.
+
+## 关于EKA的缩写名字的释义 (About EKA and its Name)
 
 使用EKA缩写的词汇主要有如下几种，见表格：
 
@@ -39,6 +55,16 @@ Here https://github.com/yasenstar/EA_MetaModel/releases you can find the latest 
 
 Here https://xiaoqi.com is my homesite for hosting the EKA concept.
 
+## Reference Models
+
+In [EKA Quick Reference (EN)](docs/eka-quick-ref_en.md), I mentioned cross-analysis of EKA to certain reference models available nowadays, recognize the new invention and developing of more reference models, here I'd like to keep adding more references contributed from the audience:
+
+| Name | Reference URL | Source |
+| --- | --- | --- |
+SDCRM (Semantic Data Charter Reference Model) | https://github.com/SemanticDataCharter/SDCRM | [Alvin Marcelo](https://www.linkedin.com/in/alvinmarcelo) 2026/05/31 |
+
+Welcome to comment for more models we can link each other.
+
 ---
 
-Edited by Xiaoqi Zhao (founder of EKA framework).
+Last updated at 2026/05/31, Edited by Xiaoqi Zhao (founder of EKA framework).
