@@ -93,7 +93,7 @@ In [EKA Quick Reference (EN)](docs/eka-quick-ref_en.md), I mentioned cross-analy
 
 | Name | Reference URL | Source |
 | --- | --- | --- |
-SDCRM (Semantic Data Charter Reference Model) | https://github.com/SemanticDataCharter/SDCRM | [Timothy Cook - Founder of SDC](https://www.linkedin.com/in/timothywaynecook),[Alvin Marcelo](https://www.linkedin.com/in/alvinmarcelo) 2026/05/31 |
+SDCRM (Semantic Data Charter Reference Model) | https://github.com/SemanticDataCharter/SDCRM | [Timothy Cook - Founder of SDC](https://www.linkedin.com/in/timothywaynecook), referred by [Alvin Marcelo](https://www.linkedin.com/in/alvinmarcelo) 2026/05/31 |
 
 Welcome to comment for more models we can link each other.
 
